@@ -1,0 +1,14 @@
+# Project Drishti - Dashboard Dependencies
+
+# Core framework
+streamlit>=1.29.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualizations
+plotly>=5.17.0
+
+# Additional utilities (if needed)
+# Add any additional dependencies below
