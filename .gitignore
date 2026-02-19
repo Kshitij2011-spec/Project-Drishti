@@ -146,15 +146,24 @@ cython_debug/
 # Streamlit
 .streamlit/
 
-# Project specific
+# ==========================================
+# Project Specific (Modified for Project Drishti)
+# ==========================================
+# Ignore all CSVs by default
 *.csv
 !requirements.txt
-outputs/*.csv
+
+# ALLOW the specific output needed for the dashboard
+!outputs/district_metrics.csv
+!data/india_districts.geojson
+
+# Keep ignoring raw geographic source files (saves space)
 data/*.shp
 data/*.shx
 data/*.dbf
 data/*.prj
 data/*.cpg
+
 temp/
 tmp/
 
