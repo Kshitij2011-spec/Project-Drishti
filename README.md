@@ -1,10 +1,23 @@
-# Project Drishti - Aadhaar MBU Coverage Monitoring Dashboard
+<div align="center">
 
-[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)](https://plotly.com/)
+# Project Drishti
 
-**An interactive dashboard for monitoring Mandatory Biometric Update (MBU) coverage across India's districts.**
+**A district-level analytics dashboard for exploring Aadhaar biometric-update coverage proxies.**
+
+![Python: Streamlit](https://img.shields.io/badge/Python-Streamlit-ff4b4b?style=flat-square&logo=streamlit&logoColor=white) ![Visualization: Plotly](https://img.shields.io/badge/Visualization-Plotly-3f4f75?style=flat-square&logo=plotly&logoColor=white) ![Districts: 750 analyzed](https://img.shields.io/badge/Districts-750%20analyzed-2563eb?style=flat-square) ![Data: 2025 proxy model](https://img.shields.io/badge/Data-2025%20proxy%20model-64748b?style=flat-square)
+
+[Dashboard](#-dashboard-features) · [Methodology](#-data--methodology) · [Quick start](#-quick-start)
+
+</div>
+
+> [!IMPORTANT]
+> Educational analytics prototype. Its coverage indicator is an enrolment-derived proxy, not verified individual-level MBU coverage or an official UIDAI assessment. Geographic matching and cohort limitations apply.
+
+| Documented metric | Figure |
+|---|---:|
+| Districts included | 750 |
+| Districts flagged as priority | 39 |
+| GeoJSON matches | ~68% |
 
 ![Dashboard Preview](docs/images/dashboard_preview.png)
 
@@ -37,8 +50,8 @@ Project Drishti is a comprehensive monitoring system designed to track and visua
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/project-drishti.git
-   cd project-drishti
+   git clone https://github.com/Kshitij2011-spec/Project-Drishti.git
+   cd Project-Drishti
    ```
 
 2. **Install dependencies**
